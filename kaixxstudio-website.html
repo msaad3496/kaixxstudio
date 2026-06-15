@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KaixxStudio | Professional Digital Designs for Modern Brands</title>
+  <meta name="description" content="KaixxStudio creates professional Canva templates, brand kits, logo systems, and social media designs for modern brands, creators, and entrepreneurs.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal: #155E5E;
+      --teal-dark: #0E4141;
+      --teal-light: #1F7A7A;
+      --coral: #FF6B6B;
+      --coral-dark: #E85A5A;
+      --cream: #FFFBF7;
+      --charcoal: #1E1E1E;
+      --charcoal-light: #333333;
+      --blush: #F4D3C4;
+      --white: #FFFFFF;
+      --gray: #F2F2F0;
+      --text: #4A4A4A;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section { padding: 110px 0; }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 70px;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--coral);
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 800;
+      color: var(--charcoal);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .section-subtitle {
+      font-size: 18px;
+      color: #777;
+      max-width: 650px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 34px;
+      border-radius: 100px;
+      font-weight: 700;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--coral);
+      color: var(--white);
+      box-shadow: 0 12px 35px rgba(255, 107, 107, 0.32);
+    }
+
+    .btn-primary:hover {
+      background: var(--coral-dark);
+      transform: translateY(-3px);
+      box-shadow: 0 16px 45px rgba(255, 107, 107, 0.4);
+    }
+
+    .btn-outline {
+      border: 2px solid var(--white);
+      color: var(--white);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--teal);
+    }
+
+    .btn-dark {
+      background: var(--charcoal);
+      color: var(--white);
+    }
+
+    .btn-dark:hover {
+      background: var(--teal);
+    }
+
+    .btn-sm {
+      padding: 12px 26px;
+      font-size: 13px;
+    }
+
+    /* ---------- Logo Mark ---------- */
+    .brand-mark {
+      width: 54px;
+      height: 54px;
+      display: block;
+    }
+
+    .brand-mark .mark-bg { fill: var(--teal); }
+    .brand-mark .mark-k {
+      stroke: var(--white);
+      stroke-width: 10;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .brand-mark .mark-dot { fill: var(--coral); }
+
+    .brand-mark.outline .mark-bg { fill: none; stroke: var(--white); stroke-width: 5; }
+    .brand-mark.outline .mark-k { stroke: var(--white); }
+    .brand-mark.white .mark-bg { fill: var(--white); }
+    .brand-mark.white .mark-k { stroke: var(--teal); }
+
+    .wordmark {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1;
+    }
+
+    .wordmark .kai { color: var(--charcoal); }
+    .wordmark .xx { color: var(--coral); }
+
+    .wordmark.white .kai { color: var(--white); }
+
+    /* ---------- Navigation ---------- */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 18px 0;
+      transition: all 0.3s ease;
+    }
+
+    .navbar.scrolled {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+      padding: 14px 0;
+    }
+
+    .navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--white);
+      transition: color 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .navbar.scrolled .nav-link { color: var(--charcoal); }
+
+    .nav-link:hover { color: var(--coral); }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+      z-index: 1001;
+    }
+
+    .hamburger span {
+      width: 28px;
+      height: 3px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar.scrolled .hamburger span { background: var(--charcoal); }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 50%, var(--teal-light) 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 140px 20px 100px;
+      overflow: hidden;
+    }
+
+    .hero-shapes {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .hero-shape {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.15;
+    }
+
+    .hero-shape.s1 {
+      width: 600px;
+      height: 600px;
+      background: var(--coral);
+      top: -200px;
+      right: -150px;
+      animation: float1 14s ease-in-out infinite;
+    }
+
+    .hero-shape.s2 {
+      width: 500px;
+      height: 500px;
+      background: var(--teal-dark);
+      bottom: -150px;
+      left: -100px;
+      animation: float2 16s ease-in-out infinite;
+    }
+
+    .hero-shape.s3 {
+      width: 400px;
+      height: 400px;
+      background: var(--blush);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      animation: float3 18s ease-in-out infinite;
+    }
+
+    @keyframes float1 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(-40px, 60px) scale(1.08); }
+    }
+    @keyframes float2 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(50px, -40px) scale(1.05); }
+    }
+    @keyframes float3 {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-45%, -55%) scale(1.1); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+    }
+
+    .hero-mark {
+      width: 140px;
+      height: 140px;
+      margin: 0 auto 30px;
+    }
+
+    .hero-title {
+      font-size: clamp(40px, 6.5vw, 78px);
+      font-weight: 800;
+      line-height: 1.08;
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-title span { color: var(--coral); }
+
+    .hero-subtitle {
+      font-size: clamp(16px, 2vw, 22px);
+      font-weight: 500;
+      opacity: 0.92;
+      max-width: 680px;
+      margin: 0 auto 40px;
+      line-height: 1.6;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 18px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      animation: bounce 2s infinite;
+    }
+
+    .scroll-hint svg {
+      width: 30px;
+      height: 30px;
+      color: var(--white);
+      opacity: 0.7;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+      40% { transform: translateX(-50%) translateY(-10px); }
+      60% { transform: translateX(-50%) translateY(-5px); }
+    }
+
+    /* ---------- About ---------- */
+    .about { background: var(--cream); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .about-text h2 {
+      font-size: clamp(30px, 4vw, 46px);
+      font-weight: 800;
+      color: var(--charcoal);
+      line-height: 1.15;
+      margin-bottom: 24px;
+    }
+
+    .about-text h2 span { color: var(--coral); }
+
+    .about-text p {
+      font-size: 17px;
+      color: #555;
+      margin-bottom: 18px;
+      line-height: 1.8;
+    }
+
+    .about-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .about-card {
+      background: var(--white);
+      border-radius: 30px;
+      padding: 60px;
+      box-shadow: 0 30px 80px rgba(21, 94, 94, 0.1);
+      text-align: center;
+    }
+
+    .about-card .brand-mark {
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 24px;
+    }
+
+    .platform-badges {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .platform-badge {
+      background: var(--white);
+      border: 2px solid var(--teal);
+      color: var(--teal);
+      padding: 10px 20px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+
+    /* ---------- Services ---------- */
+    .services { background: var(--white); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--gray);
+      border-radius: 26px;
+      padding: 44px 30px;
+      text-align: center;
+      transition: all 0.35s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-12px);
+      border-color: var(--coral);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.1);
+    }
+
+    .service-icon {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 24px;
+      color: var(--teal);
+    }
+
+    .service-card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: #777;
+      line-height: 1.6;
+    }
+
+    /* ---------- Process ---------- */
+    .process {
+      background: var(--teal);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .process .section-title { color: var(--white); }
+    .process .section-subtitle { color: rgba(255,255,255,0.8); }
+
+    .process-steps {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .step {
+      flex: 1;
+      max-width: 300px;
+      text-align: center;
+      padding: 40px 30px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 24px;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.12);
+      transition: transform 0.3s ease;
+    }
+
+    .step:hover { transform: translateY(-8px); }
+
+    .step-number {
+      width: 64px;
+      height: 64px;
+      background: var(--coral);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 800;
+      margin: 0 auto 22px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .step h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .step p {
+      font-size: 15px;
+      opacity: 0.9;
+      line-height: 1.6;
+    }
+
+    /* ---------- Work ---------- */
+    .work { background: var(--gray); }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .work-card {
+      background: var(--white);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    }
+
+    .work-thumb {
+      height: 240px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .work-thumb span {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.9);
+      z-index: 1;
+      position: relative;
+    }
+
+    .work-info {
+      padding: 28px;
+    }
+
+    .work-category {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--coral);
+      margin-bottom: 8px;
+    }
+
+    .work-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin-bottom: 10px;
+    }
+
+    .work-price {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--teal);
+    }
+
+    /* ---------- Why ---------- */
+    .why { background: var(--white); }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    .why-card {
+      text-align: center;
+      padding: 30px;
+    }
+
+    .why-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 22px;
+      color: var(--teal);
+      background: var(--cream);
+      border-radius: 50%;
+      padding: 16px;
+    }
+
+    .why-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin-bottom: 10px;
+    }
+
+    .why-card p {
+      font-size: 14px;
+      color: #777;
+      line-height: 1.6;
+    }
+
+    /* ---------- Testimonials ---------- */
+    .testimonials { background: var(--blush); }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 40px 34px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease;
+    }
+
+    .testimonial-card:hover { transform: translateY(-6px); }
+
+    .testimonial-stars {
+      color: var(--coral);
+      font-size: 18px;
+      margin-bottom: 18px;
+      letter-spacing: 2px;
+    }
+
+    .testimonial-text {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .testimonial-role {
+      font-size: 13px;
+      color: #888;
+    }
+
+    /* ---------- CTA ---------- */
+    .cta {
+      background: var(--coral);
+      color: var(--white);
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta h2 {
+      font-size: clamp(34px, 5vw, 58px);
+      font-weight: 800;
+      margin-bottom: 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta p {
+      font-size: 18px;
+      opacity: 0.95;
+      max-width: 600px;
+      margin: 0 auto 34px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta .btn {
+      background: var(--white);
+      color: var(--coral);
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta .btn:hover {
+      background: var(--charcoal);
+      color: var(--white);
+    }
+
+    /* ---------- Footer ---------- */
+    .footer {
+      background: var(--charcoal);
+      color: var(--white);
+      padding: 70px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 50px;
+      margin-bottom: 50px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .footer p {
+      font-size: 14px;
+      color: #aaa;
+      line-height: 1.7;
+      max-width: 300px;
+    }
+
+    .footer h4 {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+      color: var(--white);
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li { margin-bottom: 12px; }
+
+    .footer-links a {
+      font-size: 14px;
+      color: #aaa;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover { color: var(--coral); }
+
+    .footer-bottom {
+      border-top: 1px solid var(--charcoal-light);
+      padding-top: 26px;
+      text-align: center;
+      font-size: 13px;
+      color: #888;
+    }
+
+    /* ---------- Reveal Animations ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 1024px) {
+      .services-grid,
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .work-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonial-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: 100vh;
+        background: var(--white);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 100px 40px 40px;
+        gap: 24px;
+        transition: right 0.3s ease;
+        box-shadow: -10px 0 40px rgba(0,0,0,0.1);
+      }
+
+      .nav-menu.active { right: 0; }
+      .nav-link { color: var(--charcoal); font-size: 16px; }
+      .hamburger { display: flex; }
+      .navbar .btn { display: none; }
+
+      .about-grid { grid-template-columns: 1fr; gap: 50px; }
+      .services-grid,
+      .why-grid,
+      .work-grid,
+      .testimonial-grid { grid-template-columns: 1fr; }
+      .process-steps { flex-direction: column; align-items: center; }
+      .step { max-width: 100%; width: 100%; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-buttons { flex-direction: column; width: 100%; }
+      .hero-buttons .btn { width: 100%; }
+      .section { padding: 80px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo">
+        <svg class="brand-mark outline" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect class="mark-bg" x="10" y="10" width="100" height="100" rx="24"/>
+          <path class="mark-k" d="M38 28 v64"/>
+          <path class="mark-k" d="M38 56 L82 28"/>
+          <path class="mark-k" d="M38 56 L82 92"/>
+          <circle class="mark-dot" cx="92" cy="92" r="7"/>
+        </svg>
+        <div class="wordmark white">
+          <span class="kai">Kai</span><span class="xx">xx</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="https://www.etsy.com/shop/KaixxStudio" target="_blank" class="btn btn-primary btn-sm" style="color: var(--white);">Shop on Etsy</a>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="home">
+    <div class="hero-shapes">
+      <div class="hero-shape s1"></div>
+      <div class="hero-shape s2"></div>
+      <div class="hero-shape s3"></div>
+    </div>
+
+    <div class="hero-content">
+      <svg class="brand-mark hero-mark" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect class="mark-bg" x="10" y="10" width="100" height="100" rx="24"/>
+        <path class="mark-k" d="M38 28 v64"/>
+        <path class="mark-k" d="M38 56 L82 28"/>
+        <path class="mark-k" d="M38 56 L82 92"/>
+        <circle class="mark-dot" cx="92" cy="92" r="7"/>
+      </svg>
+
+      <h1 class="hero-title">Professional Digital Designs for <span>Modern Brands</span></h1>
+      <p class="hero-subtitle">Studio-quality Canva templates, brand kits, and logo systems by a top-rated designer. Built to elevate your brand instantly.</p>
+
+      <div class="hero-buttons">
+        <a href="https://www.etsy.com/shop/KaixxStudio" target="_blank" class="btn btn-primary">Shop on Etsy</a>
+        <a href="#services" class="btn btn-outline">View Services</a>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <span class="section-label">About the Studio</span>
+          <h2>Crafted by a <span>Top-Rated</span> Digital Designer</h2>
+          <p>I'm a professional digital designer with proven experience on Fiverr, Upwork, and Freelancer. I built KaixxStudio to deliver high-quality, editable design assets that save time and make brands look polished from day one.</p>
+          <p>Every template is designed with real brands in mind — clean, modern, and fully customizable in Canva. No expensive software. No design degree needed. Just open, edit, and use.</p>
+          <div class="platform-badges">
+            <span class="platform-badge">Fiverr Top Rated</span>
+            <span class="platform-badge">Upwork Pro</span>
+            <span class="platform-badge">Freelancer Verified</span>
+          </div>
+        </div>
+
+        <div class="about-visual reveal">
+          <div class="about-card">
+            <svg class="brand-mark" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect class="mark-bg" x="10" y="10" width="100" height="100" rx="24"/>
+              <path class="mark-k" d="M38 28 v64"/>
+              <path class="mark-k" d="M38 56 L82 28"/>
+              <path class="mark-k" d="M38 56 L82 92"/>
+              <circle class="mark-dot" cx="92" cy="92" r="7"/>
+            </svg>
+            <div class="wordmark" style="font-size: 36px;">
+              <span class="kai">Kai</span><span class="xx">xx</span>
+            </div>
+            <div class="tagline" style="font-size: 12px; margin-top: 12px;">Professional Digital Designs</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What We Create</span>
+        <h2 class="section-title">Studio-Quality Digital Assets</h2>
+        <p class="section-subtitle">Clean, modern designs that are fully editable and ready to use across your brand.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="4" />
+            <path d="M3 9h18" />
+          </svg>
+          <h3>Canva Templates</h3>
+          <p>Instagram posts, stories, Pinterest pins, presentations, and more — all editable in Canva.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2a10 10 0 0 1 10 10" />
+            <path d="M12 12 6 6" />
+          </svg>
+          <h3>Brand Kits</h3>
+          <p>Complete brand identities with logos, color palettes, fonts, and templates that work together.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 20h12" />
+            <path d="M9 12h6" />
+            <path d="M7 4v16" />
+            <path d="M17 4v16" />
+          </svg>
+          <h3>Logo Systems</h3>
+          <p>Minimalist, modern logos and monograms designed for digital and print use.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" />
+            <line x1="8" y1="21" x2="16" y2="21" />
+            <line x1="12" y1="17" x2="12" y2="21" />
+          </svg>
+          <h3>Social Media</h3>
+          <p>Cohesive content packs that help you post consistently and grow your audience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" style="color: var(--coral);">How It Works</span>
+        <h2 class="section-title">From Purchase to Publish in Minutes</h2>
+        <p class="section-subtitle">No complicated tools. No waiting. Just instant, professional design.</p>
+      </div>
+
+      <div class="process-steps">
+        <div class="step reveal">
+          <div class="step-number">1</div>
+          <h3>Open in Canva</h3>
+          <p>Every template includes a Canva link. Open it directly in your free Canva account.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">2</div>
+          <h3>Customize Everything</h3>
+          <p>Change colors, fonts, images, and text to match your brand in minutes.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">3</div>
+          <h3>Download &amp; Use</h3>
+          <p>Export as PNG, JPG, PDF, or MP4 and start using your design right away.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section class="section work" id="work">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Featured Work</span>
+        <h2 class="section-title">Popular Design Templates</h2>
+        <p class="section-subtitle">A preview of the professional assets available in the KaixxStudio shop.</p>
+      </div>
+
+      <div class="work-grid">
+        <div class="work-card reveal">
+          <div class="work-thumb" style="background: linear-gradient(135deg, #155E5E, #1F7A7A);"><span>Instagram Pack</span></div>
+          <div class="work-info">
+            <div class="work-category">Social Media</div>
+            <div class="work-title">Instagram Template Bundle</div>
+            <div class="work-price">$18</div>
+          </div>
+        </div>
+
+        <div class="work-card reveal">
+          <div class="work-thumb" style="background: linear-gradient(135deg, #FF6B6B, #E85A5A);"><span>Logo Kit</span></div>
+          <div class="work-info">
+            <div class="work-category">Branding</div>
+            <div class="work-title">Minimalist Logo Kit</div>
+            <div class="work-price">$22</div>
+          </div>
+        </div>
+
+        <div class="work-card reveal">
+          <div class="work-thumb" style="background: linear-gradient(135deg, #1E1E1E, #333333);"><span>Brand Kit</span></div>
+          <div class="work-info">
+            <div class="work-category">Branding</div>
+            <div class="work-title">Etsy Shop Branding Kit</div>
+            <div class="work-price">$28</div>
+          </div>
+        </div>
+
+        <div class="work-card reveal">
+          <div class="work-thumb" style="background: linear-gradient(135deg, #F4D3C4, #E8C4B5);"><span>Pinterest Pack</span></div>
+          <div class="work-info">
+            <div class="work-category">Social Media</div>
+            <div class="work-title">Pinterest Pin Pack</div>
+            <div class="work-price">$16</div>
+          </div>
+        </div>
+
+        <div class="work-card reveal">
+          <div class="work-thumb" style="background: linear-gradient(135deg, #155E5E, #0E4141);"><span>eBook Template</span></div>
+          <div class="work-info">
+            <div class="work-category">Marketing</div>
+            <div class="work-title">Canva eBook Template</div>
+            <div class="work-price">$24</div>
+          </div>
+        </div>
+
+        <div class="work-card reveal">
+          <div class="work-thumb" style="background: linear-gradient(135deg, #FF6B6B, #F4D3C4);"><span>Business Card</span></div>
+          <div class="work-info">
+            <div class="work-category">Print</div>
+            <div class="work-title">Business Card Template</div>
+            <div class="work-price">$14</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 50px;" class="reveal">
+        <a href="https://www.etsy.com/shop/KaixxStudio" target="_blank" class="btn btn-dark">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="section why" id="why">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Why KaixxStudio</span>
+        <h2 class="section-title">Design That Works as Hard as You Do</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+          </svg>
+          <h3>Editable in Canva</h3>
+          <p>No design skills needed. Customize every detail in a free Canva account.</p>
+        </div>
+
+        <div class="why-card reveal">
+          <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+          </svg>
+          <h3>Instant Download</h3>
+          <p>Get your files immediately after purchase and start using them today.</p>
+        </div>
+
+        <div class="why-card reveal">
+          <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+          <h3>Professional Quality</h3>
+          <p>Built by an experienced designer with top-rated platform credentials.</p>
+        </div>
+
+        <div class="why-card reveal">
+          <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 9h18" />
+            <path d="M9 21V9" />
+          </svg>
+          <h3>Reusable Files</h3>
+          <p>Use the same template again and again with new content and colors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Testimonials</span>
+        <h2 class="section-title">What Clients Say</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The Canva templates were exactly what my brand needed. Clean, professional, and so easy to customize."</p>
+          <div class="testimonial-author">Sarah M.</div>
+          <div class="testimonial-role">Brand Consultant</div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"KaixxStudio delivered a logo kit that made my Etsy shop look like a premium brand overnight."</p>
+          <div class="testimonial-author">Daniel R.</div>
+          <div class="testimonial-role">Etsy Seller</div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Fast, professional, and beautifully designed. I use these templates every week for my social media."</p>
+          <div class="testimonial-author">Priya K.</div>
+          <div class="testimonial-role">Content Creator</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="container">
+      <h2 class="reveal">Ready to Elevate Your Brand?</h2>
+      <p class="reveal">Explore professional digital designs made to help your brand stand out.</p>
+      <a href="https://www.etsy.com/shop/KaixxStudio" target="_blank" class="btn reveal">Shop on Etsy</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark white" style="width: 42px; height: 42px;" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect class="mark-bg" x="10" y="10" width="100" height="100" rx="24"/>
+              <path class="mark-k" d="M38 28 v64"/>
+              <path class="mark-k" d="M38 56 L82 28"/>
+              <path class="mark-k" d="M38 56 L82 92"/>
+              <circle class="mark-dot" cx="92" cy="92" r="7"/>
+            </svg>
+            <div class="wordmark white" style="font-size: 22px;">
+              <span class="kai">Kai</span><span class="xx">xx</span>
+            </div>
+          </div>
+          <p>Professional Canva templates, brand kits, and logo systems for modern brands, creators, and entrepreneurs.</p>
+        </div>
+
+        <div>
+          <h4>Shop</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Templates</a></li>
+            <li><a href="https://www.etsy.com/shop/KaixxStudio" target="_blank">Etsy Shop</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Pinterest</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 KaixxStudio. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.querySelector('.navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+
+    // Scroll reveal animations
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+  </script>
+
+</body>
+</html>
